@@ -1,7 +1,7 @@
 import streamlit as st
 
 st.set_page_config(
-    page_title="Food Paradise",
+    page_title="Food World",
     page_icon="🍔",
     layout="wide"
 )
