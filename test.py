@@ -57,7 +57,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # Title
-st.markdown('<div class="title">🍽️ Food W</div>',
+st.markdown('<div class="title">🍽️ Food World</div>',
             unsafe_allow_html=True)
 
 st.markdown(
